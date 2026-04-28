@@ -1,6 +1,12 @@
 {
-  "name": "my-app",
+  "name": "movie-review-app",
   "version": "1.0.0",
+  "description": "Simple Movie Review App",
   "main": "app.js",
-  "dependencies": {}
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
 }
